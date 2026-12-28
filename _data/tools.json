@@ -6089,4 +6089,12 @@
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
   }
+,{
+"name": "PDFKeepy",
+"url": "https://pdfkeepy.com",
+"description": "Compress PDFs to exact sizes, merge, split and convert files entirely in your browser, with no upload, sign-up or daily limit.",
+"category": "PDF Tools",
+"pricing": "Free",
+"featured": false
+}
 ]
